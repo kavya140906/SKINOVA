@@ -9,7 +9,7 @@ public class jdbc {
 
     private static final String USER = "root";
 
-    private static final String PASSWORD = "Ka@140906";
+    private static final String PASSWORD = "YOUR PASSWORD";
 
 
     // Reusable database connection method
